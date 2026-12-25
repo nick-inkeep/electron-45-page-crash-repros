@@ -10,7 +10,7 @@ const once = (binary, app) =>
     const child = spawn(binary, [...flags, app], { stdio: ['ignore', 'pipe', 'inherit'] })
     let out = ''
     let answer = 'no answer'
-    const timer = setTimeout(() => child.kill('SIGKILL'), 60_000)
+    const timer = setTimeout(() => child.kill('SIGKILL'), 20_000)
     child.stdout.on('data', (data) => {
       out += data
       const match = out.match(/page crashed: (true|false)/)

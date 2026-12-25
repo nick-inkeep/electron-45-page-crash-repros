@@ -23,7 +23,7 @@ for (const app of ['click', 'accessibility']) {
       await sleep(app === 'click' ? 1500 : 4000)
       const answer = crashed ? 'crashed' : 'survived'
       counts[answer] = (counts[answer] ?? 0) + 1
-      await browser.close().catch(() => {})
+      browser.process().kill('SIGKILL')
     }
     console.log(`RESULT chrome linux | ${app} | ${buildId} |`, JSON.stringify(counts))
   }
