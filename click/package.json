@@ -1,0 +1,7 @@
+{
+  "name": "click-crash",
+  "main": "main.js",
+  "devDependencies": {
+    "electron": "45.8.2"
+  }
+}

@@ -7,7 +7,7 @@ const runs = Number(process.argv[2] ?? 10)
 const once = (binary, app) =>
   new Promise((resolve) => {
     const flags = process.platform === 'linux' ? ['--no-sandbox'] : []
-    const child = spawn(binary, [...flags, `${app}/main.js`], { stdio: ['ignore', 'pipe', 'inherit'] })
+    const child = spawn(binary, [...flags, app], { stdio: ['ignore', 'pipe', 'inherit'] })
     let out = ''
     let answer = 'no answer'
     const timer = setTimeout(() => child.kill('SIGKILL'), 60_000)
