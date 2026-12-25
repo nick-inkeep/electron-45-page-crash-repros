@@ -1,0 +1,9 @@
+<!doctype html>
+<div id="spacer"></div>
+<div id="block" style="content-visibility: auto; contain-intrinsic-size: 1px 100px">
+  <p>Hello <span id="chip">citation</span> world</p>
+</div>
+<script>
+  setTimeout(() => { spacer.style.height = '30000px' }, 1000) // block is now off screen
+  setTimeout(() => { chip.remove() }, 2000)
+</script>
