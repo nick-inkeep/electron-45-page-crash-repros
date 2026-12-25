@@ -26,7 +26,7 @@ const once = (binary, app) =>
   })
 
 for (const app of ['click', 'accessibility']) {
-  for (const build of ['electron44', 'electron45', 'electron46']) {
+  for (const build of ['electron41', 'electron43', 'electron44', 'electron45', 'electron46']) {
     const counts = {}
     for (let i = 0; i < runs; i++) {
       const answer = await once(require(build), app)

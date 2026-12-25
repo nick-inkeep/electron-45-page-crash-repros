@@ -18,9 +18,11 @@ jobs:
         with:
           node-version: 24
       - run: npm install
-      - run: for v in 44 45 46; do node node_modules/electron$v/install.js; done
+      - run: for v in 41 43 44 45 46; do node node_modules/electron$v/install.js; done
         shell: bash
       - if: runner.os == 'Linux'
         run: xvfb-run -a node run.mjs 10
+      - if: runner.os == 'Linux'
+        run: xvfb-run -a node chrome.mjs 10
       - if: runner.os != 'Linux'
         run: node run.mjs 10

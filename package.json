@@ -1,8 +1,12 @@
 {
   "private": true,
   "dependencies": {
+    "electron41": "npm:electron@41.10.7",
+    "electron43": "npm:electron@43.10.1",
     "electron44": "npm:electron@44.13.3",
     "electron45": "npm:electron@45.8.2",
-    "electron46": "npm:electron@46.0.0-beta.7"
+    "electron46": "npm:electron@46.0.0-beta.7",
+    "@puppeteer/browsers": "latest",
+    "puppeteer-core": "latest"
   }
 }
